@@ -1,0 +1,93 @@
+{
+  "geode": "4.2.0",
+  "gd": {
+    "win": "2.2081",
+    "android": "2.2081",
+    "mac": "2.2081"
+  },
+  "id": "dev.usuario.speedhack_22081",
+  "name": "Speedhack UI",
+  "version": "v1.0.0",
+  "developer": "GDModder",
+  "description": "Controla y reduce la velocidad del gameplay en Geometry Dash 2.2081 desde una interfaz flotante con tecla configurable en los ajustes de Geode.",
+  "tags": [
+    "utility",
+    "gameplay",
+    "cheat"
+  ],
+  "links": {
+    "source": "https://github.com/usuario/speedhack-ui-22081"
+  },
+  "settings": {
+    "open-ui-key": {
+      "name": "Tecla para abrir interfaz",
+      "description": "Selecciona la tecla o atajo para abrir y cerrar el panel de Speedhack dentro del juego.",
+      "type": "keybind",
+      "default": "F5"
+    },
+    "speedhack-enabled": {
+      "name": "Speedhack activo",
+      "description": "Activa o desactiva la modificación de velocidad del gameplay.",
+      "type": "bool",
+      "default": true
+    },
+    "speedhack-scale": {
+      "name": "Velocidad del gameplay",
+      "description": "Factor de velocidad (0.10x para cámara lenta hasta 2.00x).",
+      "type": "float",
+      "default": 1,
+      "min": 0.1,
+      "max": 2,
+      "control": {
+        "slider": true,
+        "slider-step": 0.05
+      }
+    },
+    "only-in-playlayer": {
+      "name": "Solo dentro de niveles",
+      "description": "Aplica la velocidad reducida únicamente en PlayLayer para mantener los menús fluidos.",
+      "type": "bool",
+      "default": true
+    },
+    "sync-audio": {
+      "name": "Sincronizar audio (FMOD)",
+      "description": "Ajusta el tono y velocidad de la música junto al Speedhack.",
+      "type": "bool",
+      "default": true
+    },
+    "speedhack-safe-mode": {
+      "name": "Safe Mode automático",
+      "description": "Evita guardar progreso oficial si usaste velocidad distinta a 1.00x en el intento.",
+      "type": "bool",
+      "default": true
+    },
+    "physics-gravity-scale": {
+      "name": "Multiplicador de gravedad",
+      "type": "float",
+      "default": 1,
+      "min": 0.6,
+      "max": 1.5,
+      "control": {
+        "slider": true,
+        "slider-step": 0.05
+      }
+    },
+    "hud-enabled": {
+      "name": "HUD en partida",
+      "description": "Muestra métricas en tiempo real durante el nivel.",
+      "type": "bool",
+      "default": true
+    },
+    "hud-scale": {
+      "name": "Escala del HUD",
+      "type": "float",
+      "default": 0.95,
+      "min": 0.7,
+      "max": 1.3,
+      "control": {
+        "slider": true,
+        "slider-step": 0.05
+      }
+    }
+  }
+}
